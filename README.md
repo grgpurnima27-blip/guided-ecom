@@ -5,4 +5,6 @@ activate and deactivate your virtualenv, using uv
 ![download uv](https://docs.astral.sh/uv/getting-started/installation/#installation-methods)
 
 ## clone this Project 
-![Clone this project](git clone )
+```bash
+git clone git@github.com:kushalsubedi/guided-ecom.git
+```
