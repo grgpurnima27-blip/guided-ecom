@@ -8,3 +8,6 @@ activate and deactivate your virtualenv, using uv
 ```bash
 git clone git@github.com:kushalsubedi/guided-ecom.git
 ```
+## install dependencies in your project 
+`uv sync`
+this is similar to `pip install -r requirements.txt` but a `uv` way of doing it.
