@@ -1,0 +1,49 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>JHILIMILI TEST 🚀</title>
+
+        <!-- Tailwind -->
+        {% load compress %} {% compress css %}
+        <link rel="stylesheet" href="{% static 'dist/output.css' %}" />
+        {% endcompress %}
+    </head>
+
+    <body
+        class="bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 min-h-screen flex items-center justify-center"
+    >
+        <div class="text-center space-y-6 animate-pulse">
+            <!-- Main Glow Card -->
+            <div
+                class="bg-white/20 backdrop-blur-lg p-10 rounded-3xl shadow-2xl border border-white/30"
+            >
+                <h1 class="text-5xl font-extrabold text-white drop-shadow-lg">
+                    ✨ JHILIMILI MODE ✨
+                </h1>
+
+                <div class="bg-red-500 text-white p-10">
+                    If this is NOT red → Tailwind is broken
+                </div>
+
+                <p class="mt-4 text-white text-lg">
+                    If you see colors changing and glow → Tailwind is working 🎉
+                </p>
+
+                <!-- Glow Button -->
+                <button
+                    class="mt-6 px-8 py-3 bg-black text-white rounded-full font-bold hover:bg-white hover:text-black transition duration-300 shadow-lg hover:shadow-2xl"
+                >
+                    Click Me 🔥
+                </button>
+            </div>
+
+            <!-- Floating badge -->
+            <div class="text-white text-sm opacity-80">
+                Django + Tailwind + Compressor = jhilimili confirmed 💫
+            </div>
+        </div>
+    </body>
+</html>

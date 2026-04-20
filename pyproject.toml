@@ -6,4 +6,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "django>=6.0.4",
+    "django-compressor>=4.6.0",
 ]
+[tool.setuptools]
+packages = ["config", "ecom_products"]
