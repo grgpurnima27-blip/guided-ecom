@@ -41,11 +41,11 @@ you will work in your branch while `main` branch will be untouched, and it will 
 first checkout to main branch `git checkout main` and then`git pull origin main`
 so that my changes will also be reflected in your local machine.
 
-[!NOTE]
-Check settings.py file everytime in main branch their will also be documented things. 
+> [!NOTE]
+> Check settings.py file every time in main branch — there will also be documented things.
 
-[!WARNING]
-donot pull main branch directly in your branch, since main branch donot have things for you, it will be maintained by [kushalsubedi](https://github.com/kushalsubedi), and if you pull it directly to your branch merge conflicts will likely to occour. so be cautious. 
+> [!WARNING]
+> Do not pull main branch directly into your branch, since main branch doesn't have things for you... 
 
 
 ## (Tailwind Css config)
@@ -180,11 +180,11 @@ you can paste this but remember commas
 
 ## Now lets build a view and create a route to check the project if it is working or not 
 
-[!NOTE]
-follow the `ecom_products` `views.py` and `urls.py`
+> [!NOTE]
+> follow the `ecom_products` `views.py` and `urls.py`
 
-[!WARNING]
-Donot forget to check `config/urls.py` file and include app's `urls`
+> [!WARNING]
+> Donot forget to check `config/urls.py` file and include app's `urls`
 
 ## after updating python code  and template code 
 go to your forntend folder and run following command 
